@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+.content-preincipal {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+.container-header{
+    background-image: url(assets/image\ header.png);
+    height: auto;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center ;
+    padding: 100px 0;
+
+}
+.content-header{
+    display: flex;
+    flex-flow: column nowrap;
+    max-width: 700px;
+    gap: 30px;
+    padding: 0px 20px;
+    margin: auto; /*ALINHA A DIV AO CENTRO*/
+}
+
+.content-header h1 {
+text-align: center;
+color: #ffffff;
+font-size: 3.5rem;
+font-family: "Luckiest Guy", cursive;
+font-weight: 400;
+}
+
+.content-header p {
+    text-align: center;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.buttons-header {
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.buttons-header button  {
+    display: inline-block;
+    width: auto;
+    height: auto;
+    border-radius: 28px ;
+    padding: 10px;
+}
+
+.buttons-header .button-white a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.buttons-header .button-dark a {
+    color: #ffffff ;
+    text-decoration: none;
+    font-size: 1rem; 
+}
+
+.buttons-header .button-dark {
+    background-color: #23272A;
+}
+
+.content-section {
+    background-color: #ffffff;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 20px;
+    padding: 30px 60px;
+    width: 100vw;
+    height: auto;
+    margin: auto;
+    justify-content: center;
+}
+
+.content-section-gray {
+    background-color: #f6f6f6;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 20px;
+    padding: 30px 60px;
+    width: 100vw;
+    height: auto;
+    margin: auto;
+    justify-content: center;
+}
+
+.container-img {
+padding: 20px;
+
+}
+
+.container-img img {
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+}
+
+.container-text {
+    display: flex;
+    width: 400px;
+    padding: 20px;
+    flex-flow: column wrap;
+}
+
+.container-text h2{
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.container-text p {
+    padding-top:20px ;
+    font-size: 1rem;
+    width: 200px;
+}
+
+.section-four {
+    display: flex;
+    flex-flow: column wrap;
+    padding: 20px 80px;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    background-color:#f6f6f6;
+}
+
+.section-four h2 {
+    padding-top: 10px;
+    font-size: 2rem;
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+}
+
+.section-four h2 p {
+    width: 700px;
+    text-align: center;
+    
+}
+
+.container-img-four {
+    display: flex;
+    max-width: 700px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container-img-four img{
+    width: 100%;
+   height: auto;
+   object-fit: cover;
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #23272A;
+}
+
+@media  screen and (max-width:768px){
+    .content-section-gray {
+        flex-direction: column-reverse;
+    
+    }
+
+    .content-header h1 {
+        text-align: left;
+        font-weight: 400;
+    }
+
+    .content-header p {
+        text-align: left;
+        
+    }
+
+    .buttons-header {
+        flex-direction: column;
+    }
+
+    .container-text h2 {
+        margin-right: 30px;
+    }
+
+    h2 {
+        text-align: left;
+    }
+
+    p{
+        text-align: left;
+    }
+
+    .section-four p {
+        padding-top: 20px ;
+    }
+}
